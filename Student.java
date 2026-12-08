@@ -22,8 +22,8 @@ public class Student {
 
     public String grade() {
         double avg = average();
-        if (avg >= 80) return "A";
-        if (avg >= 80) return "B";
+        if (avg >= 90) return "A";
+        if (avg >= 90) return "B";
         if (avg >= 70) return "C";
         if (avg >= 60) return "D";
         return "F";
