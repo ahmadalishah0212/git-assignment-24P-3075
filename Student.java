@@ -20,6 +20,15 @@ public class Student {
         return rollNumber;
     }
 
+    public String grade() {
+        double avg = average();
+        if (avg >= 80) return "A";
+        if (avg >= 80) return "B";
+        if (avg >= 70) return "C";
+        if (avg >= 60) return "D";
+        return "F";
+    }
+
     public double average() {
         if (marks.length == 0) {
             return 0.0;
